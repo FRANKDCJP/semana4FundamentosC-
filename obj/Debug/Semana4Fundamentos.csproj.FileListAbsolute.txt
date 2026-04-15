@@ -1,0 +1,7 @@
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\bin\Debug\Semana4Fundamentos.exe.config
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\bin\Debug\Semana4Fundamentos.exe
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\bin\Debug\Semana4Fundamentos.pdb
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\obj\Debug\Semana4Fundamentos.csproj.AssemblyReference.cache
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\obj\Debug\Semana4Fundamentos.csproj.CoreCompileInputs.cache
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\obj\Debug\Semana4Fundamentos.exe
+C:\Users\UCA30500\Desktop\Semana4Fundamentos\obj\Debug\Semana4Fundamentos.pdb
